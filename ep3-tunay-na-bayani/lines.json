@@ -1,92 +1,158 @@
 [
  {
-  "id": 12,
+  "id": 0,
   "sec": "HOOK",
   "spk": "NARRATOR",
-  "text": "[mischievously] Si Rizal? Hindi siya ang opisyal na national hero natin."
- },
- {
-  "id": 13,
-  "sec": "HOOK",
-  "spk": "PAT",
-  "text": "[shocked] Ha?! Eh sino?"
- },
- {
-  "id": 14,
-  "sec": "HOOK",
-  "spk": "NARRATOR",
-  "text": "[playful] Wala! Walang batas na nagdeklara. Kahit si Bonifacio."
+  "text": "[mischievously] Dalawang bayani. Parehong \"para sa Pilipinas.\" Pero sino ang tunay na national hero? Hulaan mo.",
+  "tts": "[mischievously] Dalawang bayani. Parehong \"para sa Pilipinas.\" Pero sino ang tunay na national hero? Hulaan mo."
  },
  {
   "id": 1,
   "sec": "HOOK",
-  "spk": "PAT",
-  "text": "[confident] Eh 'di si Rizal na! Panulat ang sandata niya."
+  "spk": "NARRATOR",
+  "text": "Meet Team Rizal... at Team Bonifacio.",
+  "tts": "Meet Team Rizal... at Team Bonifacio."
  },
  {
   "id": 2,
   "sec": "HOOK",
-  "spk": "NASH",
-  "text": "[excited] Hindi! Si Bonifacio! Siya ang nagsimula ng rebolusyon!"
- },
- {
-  "id": 15,
-  "sec": "HOOK",
-  "spk": "NARRATOR",
-  "text": "[excited] Comment mo na kung sino ang pipiliin mo. Sa dulo, baka magbago ang isip mo."
+  "spk": "PAT",
+  "text": "[happy] Si Rizal, syempre! Ang pluma niya, gumising sa buong bayan.",
+  "tts": "[happy] Si Rizal, syempre! Ang pluma niya, gumising sa buong bayan."
  },
  {
   "id": 3,
-  "sec": "ROUND 1: Ang sandata",
-  "spk": "NARRATOR",
-  "text": "[storytelling] Si Rizal: ang Noli at El Fili, mga nobelang gumising sa mga Pilipino."
+  "sec": "HOOK",
+  "spk": "NASH",
+  "text": "[confident] Yo! Si Bonifacio! Siya ang lumaban. Period.",
+  "tts": "[confident] Yo! Si Bonifacio! Siya ang lumaban. Period."
  },
  {
   "id": 4,
   "sec": "ROUND 1: Ang sandata",
   "spk": "NARRATOR",
-  "text": "[strongly] Si Bonifacio: itinatag ang Katipunan noong 1892."
+  "text": "[dramatically] Round one. Ang sandata.",
+  "tts": "[dramatically] Round one. Ang sandata."
  },
  {
   "id": 5,
-  "sec": "ROUND 2: Ang sakripisyo",
-  "spk": "NARRATOR",
-  "text": "[seriously] Binaril si Rizal sa utos ng mga Espanyol noong 1896. Si Bonifacio, pinatay noong 1897, sa utos ng kapwa rebolusyonaryo."
+  "sec": "ROUND 1: Ang sandata",
+  "spk": "PAT",
+  "text": "[proudly] Noli Me Tángere at El Filibusterismo! Dalawang libro, gising ang Pilipino!",
+  "tts": "[proudly] Noli Me Tángere at El Filibusterismo! Dalawang libro, gising ang Pilipino!"
  },
  {
   "id": 6,
-  "sec": "ROUND 2: Ang sakripisyo",
+  "sec": "ROUND 1: Ang sandata",
   "spk": "NASH",
-  "text": "[sad] Ang sakit naman nun..."
+  "text": "[excited] Katipunan, 1892! Hindi lang sulat, laban talaga!",
+  "tts": "[excited] Katipunan, eighteen ninety-two! Hindi lang sulat, laban talaga!"
  },
  {
   "id": 7,
-  "sec": "ROUND 3: Ang twist",
+  "sec": "ROUND 2: Ang sakripisyo",
   "spk": "NARRATOR",
-  "text": "[curious] Bakit mas sikat si Rizal? Ayon sa historian na si Renato Constantino, mas gusto raw ng mga Amerikano ang bayaning reporma kaysa rebolusyon."
+  "text": "[dramatically] Round two. Ang sakripisyo.",
+  "tts": "[dramatically] Round two. Ang sakripisyo."
  },
  {
   "id": 8,
-  "sec": "ROUND 3: Ang twist",
-  "spk": "PAT",
-  "text": "[surprised] Wait, totoo ba 'yan?"
+  "sec": "ROUND 2: Ang sakripisyo",
+  "spk": "NARRATOR",
+  "text": "[seriously] Binaril si Rizal sa utos ng mga Espanyol, 1896. Si Bonifacio, pinatay noong 1897... sa utos ng kapwa rebolusyonaryo.",
+  "tts": "[seriously] Binaril si Rizal sa utos ng mga Espanyol, eighteen ninety-six. Si Bonifacio, pinatay noong eighteen ninety-seven... sa utos ng kapwa rebolusyonaryo."
  },
  {
   "id": 9,
-  "sec": "ROUND 3: Ang twist",
-  "spk": "NARRATOR",
-  "text": "[warmly] Pinagtatalunan pa rin 'yan. Pero ito ang sigurado: pareho silang kinikilalang bayani."
+  "sec": "ROUND 2: Ang sakripisyo",
+  "spk": "NASH",
+  "text": "[sad] Ang sakit naman nun.",
+  "tts": "[sad] Ang sakit naman nun."
  },
  {
   "id": 10,
-  "sec": "LESSON",
+  "sec": "ROUND 3: Ang twist",
   "spk": "NARRATOR",
-  "text": "[warmly] Si Rizal ang nagmulat. Si Bonifacio ang kumilos. Kailangan ng bayan ang dalawa."
+  "text": "[dramatically] Round three. Ang twist.",
+  "tts": "[dramatically] Round three. Ang twist."
  },
  {
   "id": 11,
+  "sec": "ROUND 3: Ang twist",
+  "spk": "NARRATOR",
+  "text": "[mischievously] Alam mo ba? Walang batas na nagdeklara ng opisyal na national hero ng Pilipinas.",
+  "tts": "[mischievously] Alam mo ba? Walang batas na nagdeklara ng opisyal na national hero ng Pilipinas."
+ },
+ {
+  "id": 12,
+  "sec": "ROUND 3: Ang twist",
+  "spk": "PAT",
+  "text": "[shocked] Ha?!",
+  "tts": "[shocked] Ha?!"
+ },
+ {
+  "id": 13,
+  "sec": "ROUND 3: Ang twist",
+  "spk": "NASH",
+  "text": "[shocked] Ha?!",
+  "tts": "[shocked] Ha?!",
+  "with_prev": true
+ },
+ {
+  "id": 14,
+  "sec": "ROUND 3: Ang twist",
+  "spk": "NARRATOR",
+  "text": "[calmly] Ayon sa historian na si Renato Constantino, pinasikat daw ng mga Amerikano si Rizal, kasi mas gusto nila ang reporma kaysa rebolusyon. Pinagtatalunan pa rin 'yan.",
+  "tts": "[calmly] Ayon sa historian na si Renato Constantino, pinasikat daw ng mga Amerikano si Rizal, kasi mas gusto nila ang reporma kaysa rebolusyon. Pinagtatalunan pa rin 'yan."
+ },
+ {
+  "id": 15,
+  "sec": "ROUND 3: Ang twist",
+  "spk": "PAT",
+  "text": "[thoughtful] Hmm... so pareho pala silang bayani?",
+  "tts": "[thoughtful] Hmm... so pareho pala silang bayani?"
+ },
+ {
+  "id": 16,
+  "sec": "LESSON",
+  "spk": "NARRATOR",
+  "text": "[warmly] So, ano ang pinagkaiba? Si Rizal ang nagmulat ng isip. Si Bonifacio ang nagpakilos ng bayan. Kailangan natin ang dalawa.",
+  "tts": "[warmly] So, ano ang pinagkaiba? Si Rizal ang nagmulat ng isip. Si Bonifacio ang nagpakilos ng bayan. Kailangan natin ang dalawa."
+ },
+ {
+  "id": 17,
+  "sec": "LESSON",
+  "spk": "NASH",
+  "text": "[surprised] Ahh. So pwede pala akong Team Bonifacio... [warmly] nang hindi minamaliit si Rizal.",
+  "tts": "[surprised] Ahh. So pwede pala akong Team Bonifacio... [warmly] nang hindi minamaliit si Rizal."
+ },
+ {
+  "id": 18,
   "sec": "ENDING",
   "spk": "NARRATOR",
-  "text": "[cheerful] Ikaw, Team Rizal o Team Bonifacio? Comment mo!"
+  "text": "[softly] Kasi ang pagiging bayani, hindi lang binabasa sa libro...",
+  "tts": "[softly] Kasi ang pagiging bayani, hindi lang binabasa sa libro..."
+ },
+ {
+  "id": 19,
+  "sec": "ENDING",
+  "spk": "PAT",
+  "text": "[shouting] Ginagawa!",
+  "tts": "[shouting] Ginagawa!"
+ },
+ {
+  "id": 20,
+  "sec": "ENDING",
+  "spk": "NASH",
+  "text": "[shouting] Ginagawa!",
+  "tts": "[shouting] Ginagawa!",
+  "with_prev": true
+ },
+ {
+  "id": 21,
+  "sec": "ENDING",
+  "spk": "NARRATOR",
+  "text": "[cheerful] Ikaw, Team Rizal o Team Bonifacio? Comment mo!",
+  "tts": "[cheerful] Ikaw, Team Rizal o Team Bonifacio? Comment mo!"
  }
 ]
