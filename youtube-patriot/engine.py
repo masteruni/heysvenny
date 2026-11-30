@@ -4,6 +4,13 @@ import cairo
 
 W, H = 1920, 1080
 
+
+def set_canvas(w, h):
+    """Switch canvas size (e.g. 1080x1920 for TikTok). Call before drawing anything."""
+    global W, H, _bg
+    W, H = w, h
+    _bg = None
+
 # palette (sampled from the original video)
 PAPER = (0.965, 0.949, 0.910)
 RULE = (0.80, 0.79, 0.76)
@@ -397,6 +404,36 @@ def figure(c, x, y, s=1.0, body=BLUE, kind="pat", expr="smile", pose="idle", tal
         c.move_to(tx, ty); c.curve_to(tx - facing * 25, ty - 18, tx - facing * 40, ty - 4 + math.sin(t * 6) * 5, tx - facing * 62, ty - 14 + math.sin(t * 6) * 8)
         c.move_to(tx, ty); c.curve_to(tx - facing * 25, ty + 2, tx - facing * 40, ty + 12 + math.sin(t * 6 + 1) * 5, tx - facing * 58, ty + 8 + math.sin(t * 6 + 1) * 8)
         c.stroke()
+        c.restore()
+    elif kind == "dipo":
+        # round glasses + graduation cap with tassel
+        c.save(); c.set_source_rgb(*INK); c.set_line_width(4)
+        for ex in (-18, 18):
+            c.arc(ex + facing * 6, head_c - 8, 15, 0, 2 * math.pi); c.stroke()
+        c.move_to(-3 + facing * 6, head_c - 8); c.line_to(3 + facing * 6, head_c - 8); c.stroke()
+        top = head_c - R + 6
+        c.rectangle(-34, top - 20, 68, 22); c.fill()
+        c.move_to(-72, top - 22); c.line_to(0, top - 44); c.line_to(72, top - 22); c.line_to(0, top - 2); c.close_path(); c.fill()
+        sw = math.sin(t * 3) * 4
+        c.set_source_rgb(*YELLOW); c.set_line_width(4)
+        c.move_to(0, top - 24); c.line_to(52, top - 18); c.line_to(54 + sw, top + 22); c.stroke()
+        c.arc(54 + sw, top + 26, 6, 0, 2 * math.pi); c.fill()
+        c.restore()
+    elif kind == "kart":
+        # towel (bimpo) over the shoulder
+        c.save()
+        c.move_to(-facing * 6, neck + 2); c.curve_to(-facing * 30, neck + 6, -facing * 38, neck + 40, -facing * 34, neck + 92)
+        c.line_to(-facing * 14, neck + 92); c.curve_to(-facing * 18, neck + 44, -facing * 10, neck + 22, facing * 14, neck + 10)
+        c.close_path()
+        c.set_source_rgb(0.98, 0.95, 0.85); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(3.5); c.stroke()
+        c.set_source_rgb(0.85, 0.45, 0.35); c.set_line_width(3)
+        c.move_to(-facing * 36, neck + 80); c.line_to(-facing * 14, neck + 80); c.stroke()
+        c.restore()
+    elif kind == "lola":
+        c.save()
+        c.arc(0, head_c - R + 4, R * 0.98, math.pi * 1.05, math.pi * 1.95); c.set_source_rgb(0.75, 0.75, 0.75); c.set_line_width(14); c.stroke()
+        c.arc(-facing * 10, head_c - R - 12, 18, 0, 2 * math.pi); c.set_source_rgb(0.75, 0.75, 0.75); c.fill_preserve()
+        c.set_source_rgb(*INK); c.set_line_width(3); c.stroke()
         c.restore()
     elif kind == "rizal":
         c.save()
