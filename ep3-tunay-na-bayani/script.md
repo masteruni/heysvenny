@@ -1,11 +1,11 @@
 # EP 3: 2 Pinoy. 1 Bayani? (Rizal vs. Bonifacio)
 
-**Format:** TikTok vertical 9:16, about 60 s. **Post:** tonight, Nov 30 (Bonifacio Day)
+**Format:** TikTok vertical 9:16, about 60 s. **Post:** Dec 1 (the day after Bonifacio Day)
 **Voices:** Narrator = Camille · PAT (Team Rizal) = Pat's voice · NASH (Team Bonifacio) = Arcel
 **Balance:** neither side loses; the Constantino claim is attributed and flagged as debated; Aguinaldo not named.
 
 ### HOOK
-**NARRATOR:** [mischievously] Bonifacio Day ngayon. Pero alam mo ba? Walang batas na nagdeklara ng opisyal na national hero ang Pilipinas.
+**NARRATOR:** [mischievously] Bonifacio Day kahapon. Pero alam mo ba? Walang batas na nagdeklara ng opisyal na national hero ang Pilipinas.
 **PAT:** [confident] Eh 'di si Rizal na! Panulat ang sandata niya.
 **NASH:** [excited] Hindi! Si Bonifacio! Siya ang nagsimula ng rebolusyon!
 
@@ -34,7 +34,7 @@
 
 ## Caption
 ```
-Bonifacio Day ngayon 🇵🇭 pero alam mo bang WALANG opisyal na national hero ang Pilipinas? 👀 Team Rizal o Team Bonifacio? 👇 #BonifacioDay #Rizal #Bonifacio #PinoyExplained #2Pinoy
+Bonifacio Day kahapon 🇵🇭 pero alam mo bang WALANG opisyal na national hero ang Pilipinas? 👀 Team Rizal o Team Bonifacio? 👇 #BonifacioDay #Rizal #Bonifacio #PinoyExplained #2Pinoy
 ```
 ## Pinned comment
 ```

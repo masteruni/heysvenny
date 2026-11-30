@@ -219,7 +219,7 @@ def scene_hook(c, S):
         k = 1 - fade(S.t, S.L(1) - 0.2, 0.5)
         c.save(); c.push_group()
         calendar(c, 540, 640, appear(S.t, 0.05))
-        pill(c, "BONIFACIO DAY", 540, 830, RED, 40, alpha=fade(S.t, 0.3))
+        pill(c, "KAHAPON: BONIFACIO DAY", 540, 830, RED, 38, alpha=fade(S.t, 0.3))
         c.pop_group_to_source(); c.paint_with_alpha(k); c.restore()
     text(c, "WALANG OPISYAL NA", 540, 300, MARKER, 74, INK, scale=max(appear(S.t, 0.0, 0.25), 0.6 if S.t < 0.05 else 0))
     text(c, "NATIONAL HERO?!", 540, 420, MARKER, 104, YELLOW, outline=INK, outline_w=10,
@@ -352,7 +352,7 @@ def scene_ending(c, S):
             text(c, lab, x, 610, MARKER, 52, WHITE); c.restore()
         text(c, "Comment mo!", 540, 730, HAND, 62, INK, bold=True, scale=appear(tt, tb + 0.5))
     confetti(c, tt, S.at(0, 0.7), seed=9, n=60)
-    text(c, "Happy Bonifacio Day!", 540, 1300, MARKER, 46, RED, alpha=fade(tt, S.at(0, 0.8)))
+    text(c, "Mabuhay ang mga bayani!", 540, 1300, MARKER, 46, RED, alpha=fade(tt, S.at(0, 0.8)))
 
 
 SCENES = {"HOOK": scene_hook, "ROUND 1": scene_r1, "ROUND 2": scene_r2, "ROUND 3": scene_r3,
