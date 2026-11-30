@@ -23,11 +23,11 @@ lines = json.load(open(f"{ROOT}/lines.json"))
 
 
 # ------------------------------------------------------------------ audio
-SPEED = 1.17   # snappier TikTok pacing (pitch preserved)
+SPEED = 1.0    # natural pacing, like the first (viral) video
 
 
 def read_wav(p):
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-af", f"atempo={SPEED}", "-ac", "1", "-ar", str(SR),
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", p] + (["-af", f"atempo={SPEED}"] if SPEED != 1.0 else []) + ["-ac", "1", "-ar", str(SR),
                           "-f", "s16le", "-"], capture_output=True, check=True).stdout
     return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
 
@@ -42,7 +42,7 @@ def _runs(a, thr_db=-38):
     return runs, n * hop
 
 
-def tighten(a, max_pause=0.22):
+def tighten(a, max_pause=0.45):
     runs, nn = _runs(a)
     keep = int(max_pause * SR); fade_n = int(SR * 0.01)
     pos, end, out = 0, len(a), []
@@ -81,7 +81,7 @@ def envelope(a):
 envs = {k: envelope(v) for k, v in clips.items()}
 
 # ------------------------------------------------------------------ timeline
-GAP, SEC_LEAD = 0.12, 0.4
+GAP, SEC_LEAD = 0.25, 0.5
 sections, order = {}, []
 t, prev = 0.15, None
 for l in lines:
