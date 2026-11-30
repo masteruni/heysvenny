@@ -23,7 +23,7 @@ lines = json.load(open(f"{ROOT}/lines.json"))
 
 
 # ------------------------------------------------------------------ audio
-SPEED = 1.12   # snappier TikTok pacing (pitch preserved)
+SPEED = 1.17   # snappier TikTok pacing (pitch preserved)
 
 
 def read_wav(p):
@@ -42,7 +42,7 @@ def _runs(a, thr_db=-38):
     return runs, n * hop
 
 
-def tighten(a, max_pause=0.26):
+def tighten(a, max_pause=0.22):
     runs, nn = _runs(a)
     keep = int(max_pause * SR); fade_n = int(SR * 0.01)
     pos, end, out = 0, len(a), []
@@ -146,6 +146,13 @@ def BONI(c, S, x, y, s=1.0, pose="fist", expr="happy", alpha=1.0, prop="bolo"):
 def header(c, S, label, sub=None):
     round_box(c, label, 540, 300, appear(S.t, 0.1), size=84)
     if sub: text(c, sub, 540, 420, HAND, 52, INK, bold=True, alpha=fade(S.t, 0.35))
+    n = int(label.split()[-1]) if label.split()[-1].isdigit() else 0
+    if n:  # 1/3 2/3 3/3 progress so viewers know how much is left
+        text(c, f"{n}/3", 900, 230, MARKER, 48, GREY)
+        for i in range(3):
+            c.arc(860 + i * 40, 262, 12, 0, 2 * math.pi)
+            c.set_source_rgb(*(YELLOW if i < n else (0.82, 0.8, 0.76))); c.fill_preserve()
+            c.set_source_rgb(*INK); c.set_line_width(3); c.stroke()
 
 
 def note(c, s, x, y, p, col=INK, size=44, w=420, fill=WHITE, stroke=INK, rot=0.0):
@@ -214,26 +221,51 @@ def candle(c, x, y, t):
 
 # ------------------------------------------------------------------ scenes
 def scene_hook(c, S):
-    # first ~3 s: the surprising fact
-    if S.t < S.L(1) + 0.4:
-        k = 1 - fade(S.t, S.L(1) - 0.2, 0.5)
-        c.save(); c.push_group()
-        calendar(c, 540, 640, appear(S.t, 0.05))
-        pill(c, "KAHAPON: BONIFACIO DAY", 540, 830, RED, 38, alpha=fade(S.t, 0.3))
-        c.pop_group_to_source(); c.paint_with_alpha(k); c.restore()
-    text(c, "WALANG OPISYAL NA", 540, 300, MARKER, 74, INK, scale=max(appear(S.t, 0.0, 0.25), 0.6 if S.t < 0.05 else 0))
-    text(c, "NATIONAL HERO?!", 540, 420, MARKER, 104, YELLOW, outline=INK, outline_w=10,
-         scale=max(appear(S.t, 0.1, 0.3), 0.6 if S.t < 0.05 else 0), rot=-0.03)
-    if S.t >= S.L(1) - 0.2:
-        dim(c, 0.0)
-        PAT(c, S, "happy" if S.t >= S.L(1) else "smile", "hold" if S.t >= S.L(1) else "idle",
-            prop="book" if S.t >= S.L(1) else None, alpha=fade(S.t, S.L(1) - 0.2))
-        NASH(c, S, "angry" if S.t >= S.L(2) else "smug", "fist" if S.t >= S.L(2) else "idle", alpha=fade(S.t, S.L(1)))
-    if S.t >= S.L(1):
-        pill(c, "TEAM RIZAL", PX, 1250, BLUE, 34, alpha=fade(S.t, S.at(1, 0.2)))
-    if S.t >= S.L(2):
-        pill(c, "TEAM BONIFACIO", NX, 1250, RED, 34, alpha=fade(S.t, S.at(2, 0.2)))
-        text(c, "VS", 540, 1040, MARKER, 90, RED, outline=WHITE, outline_w=10, scale=appear(S.t, S.at(2, 0.3)))
+    # k: 0 N "Si Rizal? Hindi..."  1 PAT "Ha?!"  2 N "Wala! ... Kahit si Bonifacio"  3 PAT team Rizal  4 NASH team Boni  5 N comment
+    text(c, "WALANG OPISYAL NA", 540, 290, MARKER, 74, INK, scale=max(appear(S.t, 0.0, 0.25), 0.7 if S.t < 0.05 else 0))
+    text(c, "NATIONAL HERO?!", 540, 410, MARKER, 104, YELLOW, outline=INK, outline_w=10,
+         scale=max(appear(S.t, 0.08, 0.3), 0.7 if S.t < 0.05 else 0), rot=-0.03)
+    pill(c, "Bonifacio Day kahapon", 540, 500, RED, 30, alpha=fade(S.t, 0.4))
+    # Pat + Nash on screen from frame one
+    pe, pp, pprop = "smile", "idle", None
+    if S.t >= S.at(0, 0.45): pe = "worried"
+    if S.t >= S.L(1): pe, pp = "shock", "shrug"
+    if S.t >= S.L(3): pe, pp, pprop = "happy", "hold", "book"
+    if S.t >= S.L(5): pe, pp, pprop = "smile", "idle", "book"
+    PAT(c, S, pe, pp, prop=pprop)
+    ne, np_ = "smug", "hips"
+    if S.t >= S.L(4): ne, np_ = "angry", "fist"
+    if S.t >= S.L(5): ne, np_ = "smug", "hips"
+    NASH(c, S, ne, np_)
+    if S.on(1):
+        text(c, "?!", PX + 120, 820, MARKER, 110, YELLOW, outline=INK, outline_w=10, scale=appear(S.t, S.L(1)))
+    # centre: Rizal, then Bonifacio, each stamped "HINDI OPISYAL"
+    if S.t < S.L(3):
+        RIZAL(c, S, 470 if S.t >= S.at(2, 0.6) else 540, 1150, 0.62, pose="idle", prop=None, alpha=fade(S.t, 0.05))
+        stamp(c, "HINDI OPISYAL", 540, 980, appear(S.t, S.at(0, 0.5)), RED, 40, rot=-0.15)
+        if S.t >= S.at(2, 0.1):
+            q = appear(S.t, S.at(2, 0.1))
+            c.save(); pop_at(c, 540, 640, q)
+            card(c, 380, 560, 320, 150, fill=(1, 0.98, 0.9), r=14)
+            text(c, "BATAS:", 540, 615, MARKER, 40, INK); text(c, "National Hero", 540, 665, HAND, 38, INK, bold=True)
+            c.restore()
+            if S.t >= S.at(2, 0.25): cross(c, 540, 635, 70 * appear(S.t, S.at(2, 0.25)), RED, 12)
+        if S.t >= S.at(2, 0.6):
+            BONI(c, S, 620, 1150, 0.62, pose="idle", prop=None, alpha=fade(S.t, S.at(2, 0.6)))
+    if S.L(4) <= S.t < S.L(5):
+        text(c, "VS", 540, 1000, MARKER, 110, RED, outline=WHITE, outline_w=10, scale=appear(S.t, S.L(4)))
+    if S.t >= S.L(3): pill(c, "TEAM RIZAL", PX, 1250, BLUE, 34, alpha=fade(S.t, S.at(3, 0.15)))
+    if S.t >= S.L(4): pill(c, "TEAM BONIFACIO", NX, 1250, RED, 34, alpha=fade(S.t, S.at(4, 0.15)))
+    if S.t >= S.L(5):
+        q = appear(S.t, S.L(5))
+        c.save(); pop_at(c, 540, 650, q)
+        card(c, 170, 545, 740, 220, r=30)
+        text(c, "COMMENT MO NA!", 540, 620, MARKER, 66, INK)
+        ctext(c, [("RIZAL", BLUE), (" o ", INK), ("BONIFACIO", RED), ("?", INK)], 540, 710, MARKER, 60)
+        c.restore()
+        if S.t >= S.at(5, 0.55):
+            text(c, "...baka magbago", 540, 980, HAND, 44, GREY, bold=True, alpha=fade(S.t, S.at(5, 0.55)))
+            text(c, "isip mo sa dulo", 540, 1035, HAND, 44, GREY, bold=True, alpha=fade(S.t, S.at(5, 0.55)))
 
 
 def scene_r1(c, S):
@@ -393,13 +425,27 @@ def draw_caption(c, T):
     for s, e, ch, spk in CAPS:
         if s <= T < e + 0.12:
             y = 1420
-            size = 58
+            size = 60
             font(c, SANS, size, bold=True)
             while text_w(c, ch) > 900 and size > 40:
                 size -= 2; font(c, SANS, size, bold=True)
-            w = text_w(c, ch)
-            rrect(c, 540 - w / 2 - 26, y - size - 6, w + 52, size + 36, 18); c.set_source_rgba(*PAPER, 0.9); c.fill()
-            text(c, ch, 540, y, SANS, size, INK, bold=True)
+            words = ch.split(); sp = text_w(c, " ")
+            ws = [text_w(c, w) for w in words]
+            tot = sum(ws) + sp * (len(words) - 1)
+            rrect(c, 540 - tot / 2 - 26, y - size - 6, tot + 52, size + 36, 18); c.set_source_rgba(*PAPER, 0.9); c.fill()
+            # current word by character position
+            frac = clamp((T - s) / max(e - s, 1e-3))
+            cum, cur = 0, len(words) - 1
+            nchar = sum(len(w) for w in words)
+            for i, w in enumerate(words):
+                cum += len(w)
+                if cum / nchar >= frac: cur = i; break
+            x = 540 - tot / 2
+            for i, (w, wd) in enumerate(zip(words, ws)):
+                if i == cur:
+                    rrect(c, x - 8, y - size + 2, wd + 16, size + 16, 10); c.set_source_rgb(*YELLOW); c.fill()
+                text(c, w, x, y, SANS, size, INK, align="left", bold=True)
+                x += wd + sp
             if spk != "NARRATOR":
                 col = {"PAT": BLUE, "NASH": RED}.get(spk, (0.35, 0.35, 0.35))
                 pill(c, spk, 540, y - size - 38, col, 30)

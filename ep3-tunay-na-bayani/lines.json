@@ -1,9 +1,21 @@
 [
  {
-  "id": 0,
+  "id": 12,
   "sec": "HOOK",
   "spk": "NARRATOR",
-  "text": "[mischievously] Bonifacio Day kahapon. Pero alam mo ba? Walang batas na nagdeklara ng opisyal na national hero ang Pilipinas."
+  "text": "[mischievously] Si Rizal? Hindi siya ang opisyal na national hero natin."
+ },
+ {
+  "id": 13,
+  "sec": "HOOK",
+  "spk": "PAT",
+  "text": "[shocked] Ha?! Eh sino?"
+ },
+ {
+  "id": 14,
+  "sec": "HOOK",
+  "spk": "NARRATOR",
+  "text": "[playful] Wala! Walang batas na nagdeklara. Kahit si Bonifacio."
  },
  {
   "id": 1,
@@ -16,6 +28,12 @@
   "sec": "HOOK",
   "spk": "NASH",
   "text": "[excited] Hindi! Si Bonifacio! Siya ang nagsimula ng rebolusyon!"
+ },
+ {
+  "id": 15,
+  "sec": "HOOK",
+  "spk": "NARRATOR",
+  "text": "[excited] Comment mo na kung sino ang pipiliin mo. Sa dulo, baka magbago ang isip mo."
  },
  {
   "id": 3,

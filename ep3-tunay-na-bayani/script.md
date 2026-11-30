@@ -5,9 +5,12 @@
 **Balance:** neither side loses; the Constantino claim is attributed and flagged as debated; Aguinaldo not named.
 
 ### HOOK
-**NARRATOR:** [mischievously] Bonifacio Day kahapon. Pero alam mo ba? Walang batas na nagdeklara ng opisyal na national hero ang Pilipinas.
+**NARRATOR:** [mischievously] Si Rizal? Hindi siya ang opisyal na national hero natin.
+**PAT:** [shocked] Ha?! Eh sino?
+**NARRATOR:** [playful] Wala! Walang batas na nagdeklara. Kahit si Bonifacio.
 **PAT:** [confident] Eh 'di si Rizal na! Panulat ang sandata niya.
 **NASH:** [excited] Hindi! Si Bonifacio! Siya ang nagsimula ng rebolusyon!
+**NARRATOR:** [excited] Comment mo na kung sino ang pipiliin mo. Sa dulo, baka magbago ang isip mo.
 
 ### ROUND 1: Ang sandata
 **NARRATOR:** [storytelling] Si Rizal: ang Noli at El Fili, mga nobelang gumising sa mga Pilipino.
