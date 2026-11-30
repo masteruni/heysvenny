@@ -1,0 +1,5 @@
+out/
+preview/
+clips/
+__pycache__/
+audio/music_*.mp3

@@ -1,0 +1,446 @@
+[
+ {
+  "id": 0,
+  "sec": "COLD OPEN",
+  "spk": "NARRATOR",
+  "text": "[mischievously] Dalawang Pinoy. Parehong \"I love the Philippines.\" Pero isa lang sa kanila ang patriot. Hulaan mo kung sino."
+ },
+ {
+  "id": 1,
+  "sec": "COLD OPEN",
+  "spk": "NARRATOR",
+  "text": "[excited] Sa video na 'to, pitong rounds. Pitong sitwasyon na siguradong nakita mo na sa totoong buhay. Sa dulo, malalaman mo kung Pat ka... o Nash. [short pause] Game?"
+ },
+ {
+  "id": 2,
+  "sec": "MEET PAT & NASH",
+  "spk": "NARRATOR",
+  "text": "Meet Pat... at si Nash."
+ },
+ {
+  "id": 3,
+  "sec": "MEET PAT & NASH",
+  "spk": "PAT",
+  "text": "[happy] Hi! Mahal ko ang Pilipinas, kaya gusto kong makatulong."
+ },
+ {
+  "id": 4,
+  "sec": "MEET PAT & NASH",
+  "spk": "NASH",
+  "text": "[confident] Yo! Tayo ang pinakamagaling sa mundo. Period."
+ },
+ {
+  "id": 5,
+  "sec": "MEET PAT & NASH",
+  "spk": "PAT",
+  "text": "[cheerful] Mahilig ako sa sinigang, OPM, at sa mga lola na nagbebenta ng kakanin sa kanto."
+ },
+ {
+  "id": 6,
+  "sec": "MEET PAT & NASH",
+  "spk": "NASH",
+  "text": "[proudly] Ako? Mahilig ako sa... pagiging Pinoy. [short pause] Basta Pinoy, panalo. Kapag hindi Pinoy, talo."
+ },
+ {
+  "id": 7,
+  "sec": "MEET PAT & NASH",
+  "spk": "NARRATOR",
+  "text": "[amused] Hmm. Mukhang may problema na tayo. Simulan na natin."
+ },
+ {
+  "id": 8,
+  "sec": "ROUND 1: Natalo ang Gilas",
+  "spk": "NARRATOR",
+  "text": "[dramatically] Round one. Natalo ang Gilas."
+ },
+ {
+  "id": 9,
+  "sec": "ROUND 1: Natalo ang Gilas",
+  "spk": "PAT",
+  "text": "[sighs] Sayang! [excited] Pero laban lang, Gilas! Babawi tayo next game!"
+ },
+ {
+  "id": 10,
+  "sec": "ROUND 1: Natalo ang Gilas",
+  "spk": "NASH",
+  "text": "[angry] Daya ng referee! At ang pangit pa ng bansa nila!"
+ },
+ {
+  "id": 11,
+  "sec": "ROUND 1: Natalo ang Gilas",
+  "spk": "NARRATOR",
+  "text": "[calmly] Pansinin mo. Pareho silang nalungkot. Pero si Pat, sumuporta. Si Nash, nanlait ng ibang bansa, na wala namang kinalaman sa laro."
+ },
+ {
+  "id": 12,
+  "sec": "ROUND 2: Foreign vlogger sa EDSA",
+  "spk": "NARRATOR",
+  "text": "[dramatically] Round two. Isang foreign vlogger, nag-post: \"Grabe ang traffic sa EDSA!\""
+ },
+ {
+  "id": 13,
+  "sec": "ROUND 2: Foreign vlogger sa EDSA",
+  "spk": "NASH",
+  "text": "[shouting] Ano?! Bash natin 'to! Report! Umuwi ka na lang sa bansa mo!"
+ },
+ {
+  "id": 14,
+  "sec": "ROUND 2: Foreign vlogger sa EDSA",
+  "spk": "PAT",
+  "text": "[thoughtful] Hmm, totoo naman eh. Sana mas ayusin pa ang public transport. [laughs] Pero kuya, try mo mag-jeep! Masarap ang fishball dito."
+ },
+ {
+  "id": 15,
+  "sec": "ROUND 2: Foreign vlogger sa EDSA",
+  "spk": "NARRATOR",
+  "text": "[warmly] Ang patriot, kayang tanggapin ang totoo, kahit masakit. Kasi hindi mo maaayos ang problemang ayaw mong aminin."
+ },
+ {
+  "id": 16,
+  "sec": "ROUND 3: Bumaha sa barangay",
+  "spk": "NARRATOR",
+  "text": "[dramatically] Round three. Bumaha sa barangay."
+ },
+ {
+  "id": 17,
+  "sec": "ROUND 3: Bumaha sa barangay",
+  "spk": "NASH",
+  "text": "[casual] Teka, post muna. Hashtag ProudPinoy! [short pause] Okay, uwi na 'ko."
+ },
+ {
+  "id": 18,
+  "sec": "ROUND 3: Bumaha sa barangay",
+  "spk": "PAT",
+  "text": "[excited] Tara, bayanihan! Linis tayo ng kanal, tapos i-report natin sa barangay."
+ },
+ {
+  "id": 19,
+  "sec": "ROUND 3: Bumaha sa barangay",
+  "spk": "NARRATOR",
+  "text": "[warmly] Ang pagmamahal sa bayan, hindi hashtag. Gawa."
+ },
+ {
+  "id": 20,
+  "sec": "ROUND 4: Beauty pageant",
+  "spk": "NARRATOR",
+  "text": "[dramatically] Round four. Pageant night. Runner-up lang ang kandidata natin."
+ },
+ {
+  "id": 21,
+  "sec": "ROUND 4: Beauty pageant",
+  "spk": "NASH",
+  "text": "[furious] Robbed! Luto 'yan! Tara, i-spam natin ng comments ang nanalo!"
+ },
+ {
+  "id": 22,
+  "sec": "ROUND 4: Beauty pageant",
+  "spk": "PAT",
+  "text": "[proudly] Ang galing pa rin ng representative natin! [warmly] At congrats din sa nanalo. Ang ganda ng sagot niya, in fairness."
+ },
+ {
+  "id": 23,
+  "sec": "ROUND 4: Beauty pageant",
+  "spk": "NARRATOR",
+  "text": "[calmly] Ang tunay na proud, hindi kailangang mang-bash para maramdaman na panalo."
+ },
+ {
+  "id": 24,
+  "sec": "ROUND 5: Isyu sa West Philippine Sea",
+  "spk": "NARRATOR",
+  "text": "[seriously] Round five. Medyo seryoso 'to. Balita: may bagong tensyon sa West Philippine Sea."
+ },
+ {
+  "id": 25,
+  "sec": "ROUND 5: Isyu sa West Philippine Sea",
+  "spk": "NASH",
+  "text": "[shouting] 'Yan na nga! Lahat ng taga-roon, kalaban! Kahit 'yung kaklase kong exchange student, i-unfriend ko na!"
+ },
+ {
+  "id": 26,
+  "sec": "ROUND 5: Isyu sa West Philippine Sea",
+  "spk": "PAT",
+  "text": "[firmly] Teka lang. Ipaglaban natin ang karapatan natin, may 2016 arbitral ruling tayo na pumabor sa Pilipinas. [thoughtful] Pero 'yung kaklase mo, estudyante lang. Hindi siya ang gumawa ng polisiya."
+ },
+ {
+  "id": 27,
+  "sec": "ROUND 5: Isyu sa West Philippine Sea",
+  "spk": "NARRATOR",
+  "text": "[warmly] Ito ang pinakamahalagang aral. Puwede kang manindigan para sa bansa, nang matatag. Pero ang kalaban ay ang maling gawain, hindi ang ordinaryong tao."
+ },
+ {
+  "id": 28,
+  "sec": "ROUND 6: Election season",
+  "spk": "NARRATOR",
+  "text": "[dramatically] Round six. Election season."
+ },
+ {
+  "id": 29,
+  "sec": "ROUND 6: Election season",
+  "spk": "NASH",
+  "text": "[excited] Uy, viral 'tong post! \"Sikreto ng gobyerno, ibinunyag!\" Share ko na!"
+ },
+ {
+  "id": 30,
+  "sec": "ROUND 6: Election season",
+  "spk": "PAT",
+  "text": "[curious] Sandali, anong source niyan? [short pause] Walang link. Bagong gawa lang ang page. [laughs] Fake 'yan, pre."
+ },
+ {
+  "id": 31,
+  "sec": "ROUND 6: Election season",
+  "spk": "NASH",
+  "text": "[annoyed] Eh 'di kampi ka sa kabila! Traydor!"
+ },
+ {
+  "id": 32,
+  "sec": "ROUND 6: Election season",
+  "spk": "PAT",
+  "text": "[calmly] Hindi. Gusto ko lang na totoo ang pinaniniwalaan natin. Iba man ang boto mo, Pilipino ka pa rin."
+ },
+ {
+  "id": 33,
+  "sec": "ROUND 6: Election season",
+  "spk": "NARRATOR",
+  "text": "[warmly] Ang patriot, nagmamahal sa bayan, pati sa mga kababayang iba ang opinyon."
+ },
+ {
+  "id": 34,
+  "sec": "ROUND 7: Twist! Imported vs. local",
+  "spk": "NARRATOR",
+  "text": "[mischievously] Round seven. Pero this time... may twist."
+ },
+ {
+  "id": 35,
+  "sec": "ROUND 7: Twist! Imported vs. local",
+  "spk": "PAT",
+  "text": "[casual] Bibili ako ng bagong sapatos. Imported na lang, mas sosyal. 'Yung local, pang-masa lang naman."
+ },
+ {
+  "id": 36,
+  "sec": "ROUND 7: Twist! Imported vs. local",
+  "spk": "NASH",
+  "text": "[proudly] Ha! Gawa sa Marikina 'tong sapatos ko. World-class 'to, pre! Bakit mo minamaliit ang gawang Pinoy?"
+ },
+ {
+  "id": 37,
+  "sec": "ROUND 7: Twist! Imported vs. local",
+  "spk": "PAT",
+  "text": "[surprised] Oh... [laughs] Oo nga. Tama ka dun, Nash."
+ },
+ {
+  "id": 38,
+  "sec": "ROUND 7: Twist! Imported vs. local",
+  "spk": "NARRATOR",
+  "text": "[laughs] Point for Nash! Kasi ang pagmamahal sa sariling gawa, parte rin ng nationalism. 'Yung healthy na klase. [short pause] At kahit si Pat, may natututunan pa."
+ },
+ {
+  "id": 39,
+  "sec": "ANO ANG PINAGKAIBA?",
+  "spk": "NARRATOR",
+  "text": "[warmly] So, ano ang pinagkaiba?"
+ },
+ {
+  "id": 40,
+  "sec": "ANO ANG PINAGKAIBA?",
+  "spk": "NARRATOR",
+  "text": "Patriotism is love for your country: its people, its culture, its values. Proud ka, pero kaya mong aminin ang mali, at kumikilos ka para ayusin ito."
+ },
+ {
+  "id": 41,
+  "sec": "ANO ANG PINAGKAIBA?",
+  "spk": "NARRATOR",
+  "text": "Nationalism is a strong sense of national identity and unity. Inuuna ang interes at kalayaan ng bansa. Pero kapag naging \"kami lang ang magaling, mababa kayo,\" extreme nationalism na 'yan."
+ },
+ {
+  "id": 42,
+  "sec": "ANO ANG PINAGKAIBA?",
+  "spk": "NASH",
+  "text": "[confused] Wait lang... so masama ang nationalism?"
+ },
+ {
+  "id": 43,
+  "sec": "ANO ANG PINAGKAIBA?",
+  "spk": "NARRATOR",
+  "text": "[warmly] Hindi palagi!"
+ },
+ {
+  "id": 44,
+  "sec": "BAKIT MAY NATIONALISM SA PILIPINAS? (short history)",
+  "spk": "NARRATOR",
+  "text": "[storytelling] Balik tayo sa 1872. Binitay ng mga Espanyol ang tatlong paring Pilipino, sina Gomburza. Maraming Pilipino ang nagising: \"Bakit tayo inaapi sa sarili nating bayan?\""
+ },
+ {
+  "id": 45,
+  "sec": "BAKIT MAY NATIONALISM SA PILIPINAS? (short history)",
+  "spk": "NARRATOR",
+  "text": "Isa sa mga nagising, si José Rizal. Isinulat niya ang Noli Me Tángere, at inialay niya ito sa ating bayan. Ipinakita niya ang mga sakit ng lipunan. Hindi para manlait, kundi para magamot."
+ },
+ {
+  "id": 46,
+  "sec": "BAKIT MAY NATIONALISM SA PILIPINAS? (short history)",
+  "spk": "NARRATOR",
+  "text": "[softly] 'Yan ang patriot. Inamin ang mali, kasi mahal ang bayan."
+ },
+ {
+  "id": 47,
+  "sec": "BAKIT MAY NATIONALISM SA PILIPINAS? (short history)",
+  "spk": "NARRATOR",
+  "text": "[strongly] Noong 1892, itinatag ni Andrés Bonifacio ang Katipunan. At noong June 12, 1898, idineklara ang kalayaan ng Pilipinas sa Kawit, Cavite."
+ },
+ {
+  "id": 48,
+  "sec": "BAKIT MAY NATIONALISM SA PILIPINAS? (short history)",
+  "spk": "NARRATOR",
+  "text": "[warmly] Sina Rizal at Bonifacio, nationalists. Lumaban sila para sa malayang Pilipinas, hindi para mang-api ng ibang lahi."
+ },
+ {
+  "id": 49,
+  "sec": "KAPAG SUMOBRA ANG NATIONALISM",
+  "spk": "NARRATOR",
+  "text": "[seriously] Pero ano'ng nangyayari kapag sumobra? [short pause] Noong World War II, ang extreme nationalism ng ilang bansa ang nagtulak sa digmaan. At tayong mga Pilipino, isa sa mga naging biktima noong Japanese occupation."
+ },
+ {
+  "id": 50,
+  "sec": "KAPAG SUMOBRA ANG NATIONALISM",
+  "spk": "NARRATOR",
+  "text": "[softly] At nagsisimula 'yan sa maliliit na bagay. Heto ang tatlong senyales na baka sumosobra na:"
+ },
+ {
+  "id": 51,
+  "sec": "KAPAG SUMOBRA ANG NATIONALISM",
+  "spk": "NARRATOR",
+  "text": "Una. Lagi mong sinisisi ang ibang lahi sa problema ng bansa."
+ },
+ {
+  "id": 52,
+  "sec": "KAPAG SUMOBRA ANG NATIONALISM",
+  "spk": "NARRATOR",
+  "text": "Pangalawa. Galit ka agad kapag may pumuna, kahit totoo naman."
+ },
+ {
+  "id": 53,
+  "sec": "KAPAG SUMOBRA ANG NATIONALISM",
+  "spk": "NARRATOR",
+  "text": "Pangatlo. \"Kung hindi ka kasama, kalaban ka.\""
+ },
+ {
+  "id": 54,
+  "sec": "KAPAG SUMOBRA ANG NATIONALISM",
+  "spk": "NASH",
+  "text": "[nervously] Uh... tatlo 'yun lahat sa'kin ah."
+ },
+ {
+  "id": 55,
+  "sec": "KAPAG SUMOBRA ANG NATIONALISM",
+  "spk": "NARRATOR",
+  "text": "[laughs] Okay lang, Nash. Ang mahalaga, natututo. Kaya tandaan mo:"
+ },
+ {
+  "id": 56,
+  "sec": "KAPAG SUMOBRA ANG NATIONALISM",
+  "spk": "NARRATOR",
+  "text": "[firmly] Healthy nationalism unites. Extreme nationalism divides."
+ },
+ {
+  "id": 57,
+  "sec": "KAPAG SUMOBRA ANG NATIONALISM",
+  "spk": "NASH",
+  "text": "[surprised] Ahh. So pwede pala akong proud... [warmly] nang hindi minamaliit ang iba."
+ },
+ {
+  "id": 58,
+  "sec": "QUICK QUIZ: Pat o Nash?",
+  "spk": "NARRATOR",
+  "text": "[playful] Quick quiz! Pat o Nash? Sagutin mo sa isip mo."
+ },
+ {
+  "id": 59,
+  "sec": "QUICK QUIZ: Pat o Nash?",
+  "spk": "NARRATOR",
+  "text": "Number one. Sinabi mong \"lahat ng foreigner, mayayabang.\" [short pause] Nash 'yan."
+ },
+ {
+  "id": 60,
+  "sec": "QUICK QUIZ: Pat o Nash?",
+  "spk": "NARRATOR",
+  "text": "Number two. Nag-volunteer ka sa relief operations pagkatapos ng bagyo. [short pause] Pat!"
+ },
+ {
+  "id": 61,
+  "sec": "QUICK QUIZ: Pat o Nash?",
+  "spk": "NARRATOR",
+  "text": "Number three. Bumili ka ng gawang lokal, pero hindi mo nilait ang imported. [short pause] Pat din!"
+ },
+ {
+  "id": 62,
+  "sec": "QUICK QUIZ: Pat o Nash?",
+  "spk": "NARRATOR",
+  "text": "Number four. Nakita mong may nagkalat ng basura sa kalsada, sabi mo, \"Ganyan talaga ang Pinoy, wala nang pag-asa.\" [short pause] Hmm, hindi Nash, pero hindi rin Pat. 'Yan ang sumuko na. Huwag ganun!"
+ },
+ {
+  "id": 63,
+  "sec": "QUICK QUIZ: Pat o Nash?",
+  "spk": "NARRATOR",
+  "text": "Number five. Nagsuot ka ng barong sa graduation mo abroad, at in-explain mo sa classmates mo kung ano 'yun. [short pause] Pat 'yan! Proud, at nagbabahagi."
+ },
+ {
+  "id": 64,
+  "sec": "QUICK QUIZ: Pat o Nash?",
+  "spk": "NARRATOR",
+  "text": "[laughs] Ilan ang nakuha mo? I-comment mo!"
+ },
+ {
+  "id": 65,
+  "sec": "PARA SA KABATAANG PILIPINO",
+  "spk": "NARRATOR",
+  "text": "[warmly] Kaya para sa kabataang Pilipino:"
+ },
+ {
+  "id": 66,
+  "sec": "PARA SA KABATAANG PILIPINO",
+  "spk": "NARRATOR",
+  "text": "Bumoto nang matalino. Kilalanin ang kandidato, hindi lang ang kanta."
+ },
+ {
+  "id": 67,
+  "sec": "PARA SA KABATAANG PILIPINO",
+  "spk": "NARRATOR",
+  "text": "Suportahan ang gawang lokal. Ang bawat bili mo, trabaho para sa kapwa Pilipino."
+ },
+ {
+  "id": 68,
+  "sec": "PARA SA KABATAANG PILIPINO",
+  "spk": "NARRATOR",
+  "text": "Mag-fact-check bago mag-share. Isang click lang, pero malaki ang epekto."
+ },
+ {
+  "id": 69,
+  "sec": "PARA SA KABATAANG PILIPINO",
+  "spk": "NARRATOR",
+  "text": "At respetuhin ang ibang lahi. Kasi ang respeto, hindi kabawasan ng pagmamahal sa bayan."
+ },
+ {
+  "id": 70,
+  "sec": "ENDING",
+  "spk": "NARRATOR",
+  "text": "[softly] Kasi ang tunay na pagmamahal sa bayan, hindi lang sinasabi..."
+ },
+ {
+  "id": 71,
+  "sec": "ENDING",
+  "spk": "PAT",
+  "text": "[shouting] Ginagawa!"
+ },
+ {
+  "id": 72,
+  "sec": "ENDING",
+  "spk": "NASH",
+  "text": "[shouting] Ginagawa!"
+ },
+ {
+  "id": 73,
+  "sec": "ENDING",
+  "spk": "NARRATOR",
+  "text": "[cheerful] Ikaw, Pat ka ba o Nash? I-comment mo sa baba. At kung may natutunan ka, i-share mo sa barkada mo. [short pause] Kita-kits sa susunod na episode!"
+ }
+]
