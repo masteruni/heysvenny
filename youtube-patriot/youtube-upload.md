@@ -15,20 +15,20 @@ Ikaw, Pat ka ba o Nash? I-comment mo! 👇
 
 CHAPTERS
 0:00 2 Pinoy. 1 Patriot.
-0:23 Meet Pat & Nash
-1:01 Round 1: Natalo ang Gilas
-1:30 Round 2: Foreign vlogger sa EDSA
-2:05 Round 3: Bumaha sa barangay
-2:29 Round 4: Pageant night
-2:57 Round 5: West Philippine Sea
-3:45 Round 6: Election season
-4:24 Round 7: Twist!
-5:04 Ano ang pinagkaiba?
-5:41 Bakit may nationalism sa Pilipinas?
-6:46 Kapag sumobra ang nationalism
-7:45 Quick quiz: Pat o Nash?
-8:49 Para sa kabataang Pilipino
-9:19 Ginagawa!
+0:18 Meet Pat & Nash
+0:46 Round 1: Natalo ang Gilas
+1:08 Round 2: Foreign vlogger sa EDSA
+1:34 Round 3: Bumaha sa barangay
+1:51 Round 4: Pageant night
+2:13 Round 5: West Philippine Sea
+2:50 Round 6: Election season
+3:19 Round 7: Twist!
+3:51 Ano ang pinagkaiba?
+4:22 Bakit may nationalism sa Pilipinas?
+5:18 Kapag sumobra ang nationalism
+6:08 Quick quiz: Pat o Nash?
+6:58 Para sa kabataang Pilipino
+7:23 Ginagawa!
 
 A video by Sven Laureno.
 Music: "Little Grin" by Earle Belo (Epidemic Sound)

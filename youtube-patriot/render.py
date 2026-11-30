@@ -20,7 +20,58 @@ def read_wav(p):
     return np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
 
 
-clips = {l["id"]: read_wav(f"{ROOT}/clips/{l['id']}.wav") for l in lines}
+MAX_PAUSE = 0.35   # longest silence kept inside a spoken line (eleven_v3 leaves long gaps)
+
+
+def tighten(a, max_pause=MAX_PAUSE, thr_db=-38):
+    """Shorten every internal silence longer than max_pause, with short fades at the joins."""
+    hop = SR // 100
+    n = len(a) // hop
+    db = 20 * np.log10(np.sqrt((a[: n * hop].reshape(n, hop) ** 2).mean(1)) + 1e-9)
+    quiet = db < thr_db
+    keep, i, out = int(max_pause * SR), 0, []
+    s = None
+    runs = []
+    for k, q in enumerate(list(quiet) + [False]):
+        if q and s is None: s = k
+        elif not q and s is not None:
+            runs.append((s * hop, k * hop)); s = None
+    pos = 0
+    fade = int(SR * 0.01)
+    end = len(a)
+    for s0, e0 in runs:
+        if s0 == 0:                       # leading silence -> keep 50 ms
+            pos = max(0, e0 - int(SR * 0.05)); continue
+        if e0 >= (len(a) // hop) * hop:   # trailing silence -> keep 100 ms
+            end = min(len(a), s0 + int(SR * 0.10)); continue
+        if (e0 - s0) <= keep:
+            continue
+        half = keep // 2
+        out.append(a[pos: s0 + half].copy())
+        pos = e0 - half
+    out.append(a[pos:end].copy())
+    for seg in out[1:]:
+        seg[:fade] *= np.linspace(0, 1, min(fade, len(seg)))
+    for seg in out[:-1]:
+        seg[-fade:] *= np.linspace(1, 0, min(fade, len(seg)))
+    return np.concatenate(out)
+
+
+clips = {l["id"]: tighten(read_wav(f"{ROOT}/clips/{l['id']}.wav")) for l in lines}
+
+
+def pauses(a, thr_db=-38, min_len=0.2):
+    """Internal pauses (start, end) in seconds."""
+    hop = SR // 100
+    n = len(a) // hop
+    db = 20 * np.log10(np.sqrt((a[: n * hop].reshape(n, hop) ** 2).mean(1)) + 1e-9)
+    out, s = [], None
+    for k, q in enumerate(list(db < thr_db) + [False]):
+        if q and s is None: s = k
+        elif not q and s is not None:
+            if (k - s) * 0.01 >= min_len and s > 5 and k < n - 5: out.append((s * 0.01, k * 0.01))
+            s = None
+    return out
 
 
 def envelope(a):
@@ -35,16 +86,16 @@ def envelope(a):
 envs = {k: envelope(v) for k, v in clips.items()}
 
 # ------------------------------------------------------------------ timeline
-GAP = 0.32
-SEC_LEAD = 0.9          # time between section start and its first line
-ROUND_TAIL = 1.6        # hold after a round for the score pop
+GAP = 0.12
+SEC_LEAD = 0.45         # time between section start and its first line
+ROUND_TAIL = 0.8        # hold after a round for the score pop
 sections, order = {}, []
 t = 0.3
 prev = None
 for l in lines:
     if l["sec"] != prev:
         if prev is not None:
-            t += 0.5 + (ROUND_TAIL if prev.startswith("ROUND") else 0.3)
+            t += 0.2 + (ROUND_TAIL if prev.startswith("ROUND") else 0.1)
         sections[l["sec"]] = {"start": t, "lines": []}
         order.append(l["sec"])
         t += SEC_LEAD
@@ -62,6 +113,14 @@ TOTAL = t + END_HOLD
 for i, name in enumerate(order):
     sections[name]["end"] = sections[order[i + 1]]["start"] if i + 1 < len(order) else TOTAL
 ALL = [x for n in order for x in sections[n]["lines"]]
+
+# quiz answers appear right after the narrator's pause, just before the answer is spoken
+_qname = [o for o in order if o.startswith("QUICK QUIZ")][0]
+QUIZ_ANS = []
+for _k in range(1, 6):
+    _x = sections[_qname]["lines"][_k]
+    _ps = pauses(clips[_x["id"]])
+    QUIZ_ANS.append(_x["start"] + (_ps[-1][1] if _ps else _x["dur"] * 0.6))
 
 
 class Sec:
@@ -83,6 +142,12 @@ class Sec:
 
     def at(self, k, frac=0.0):  # time at fraction of line k
         return self.L(k) + self.ls[k]["dur"] * frac
+
+    def last_pause_end(self, k, default=0.6):
+        """Relative time when the last internal pause of line k ends (e.g. before a quiz answer)."""
+        ps = pauses(clips[self.ls[k]["id"]])
+        if not ps: return self.at(k, default)
+        return self.L(k) + ps[-1][1]
 
     def since(self, k):
         return self.t - self.L(k)
@@ -724,7 +789,7 @@ def scene_quiz(c, S):
     text_block(c, q, 1000, 360, 950, HAND, 56, INK, bold=True)
     c.restore()
     # answer after the "[short pause]"
-    ta = S.at(1 + k, 0.62 if k != 3 else 0.55)
+    ta = QUIZ_ANS[k] - S.s["start"]
     if S.t >= ta:
         pa = appear(S.t, ta)
         c.save(); c.translate(1420, 600); c.rotate(-0.12); pop_at(c, 0, 0, pa)
@@ -940,7 +1005,7 @@ def build_audio(path):
         speech = np.clip(env * 12, 0, 1)
         k = np.ones(int(SR * 0.4)) / int(SR * 0.4)
         speech = np.convolve(speech, k, "same")
-        gain = 0.16 - 0.10 * speech
+        gain = 0.34 - 0.20 * speech
         fade_in = np.clip(np.arange(n) / (SR * 1.5), 0, 1)
         fade_out = np.clip((n - np.arange(n)) / (SR * 4), 0, 1)
         music *= gain * fade_in * fade_out
