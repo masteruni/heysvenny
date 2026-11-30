@@ -992,7 +992,8 @@ def build_audio(path):
         raw = subprocess.run(["ffmpeg", "-v", "error", "-i", mpath, "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"],
                              capture_output=True, check=True).stdout
         m = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
-        xf = int(SR * 2.0); pos = 0
+        m = m[: int(SR * 109.0)]   # the track fades out after ~109 s: loop only the full-level part
+        xf = int(SR * 1.5); pos = 0
         ramp = np.linspace(0, 1, xf, dtype=np.float32)
         while pos < n:
             seg = m.copy()
