@@ -72,7 +72,7 @@
 
 > Visual: Kart's backstory in one quick sketch: working young, helping his family.
 
-**NARRATOR:** [playful] Pero may trabahong kailangan talaga ng diploma. Gusto mo bang diskarte lang ang doktor mo?
+**NARRATOR:** [playful] Pero may trabahong kailangan talaga ng diploma. Gusto mo bang ang doktor mo, nag-aral lang sa YouTube?
 
 **DIPO & KART:** [laughs] Hindi!
 

@@ -57,7 +57,18 @@ def tighten(a, max_pause=0.26):
     return np.concatenate(out)
 
 
-clips = {l["id"]: tighten(read_wav(f"{ROOT}/clips/{l['id']}.wav")) for l in lines}
+def trim_lead(a, thr_db=-30, pre=0.08):
+    """Drop quiet breaths before the first clearly voiced frame (keeps captions/mouths in sync)."""
+    hop = SR // 100; n = len(a) // hop
+    db = 20 * np.log10(np.sqrt((a[: n * hop].reshape(n, hop) ** 2).mean(1)) + 1e-9)
+    loud = np.nonzero(db > thr_db)[0]
+    if not len(loud): return a
+    i = max(0, loud[0] * hop - int(SR * pre))
+    out = a[i:].copy(); f = min(int(SR * 0.01), len(out)); out[:f] *= np.linspace(0, 1, f)
+    return out
+
+
+clips = {l["id"]: trim_lead(tighten(read_wav(f"{ROOT}/clips/{l['id']}.wav"))) for l in lines}
 
 
 def envelope(a):
@@ -357,7 +368,13 @@ def scene_lesson(c, S):
                 card(c, x - 50, 990, 100, 64, fill=(1, 1, 0.95), r=8, lw=3, sh=3, alpha=a)
                 text(c, "LICENSE", x, 1030, SANS, 16, INK, bold=True, alpha=a)
         if S.t >= S.at(2, 0.6):
-            note(c, "Gusto mo bang diskarte lang ang doktor mo?", 540, 1160, appear(S.t, S.at(2, 0.6)), INK, 46, 900)
+            q = appear(S.t, S.at(2, 0.62))
+            c.save(); pop_at(c, 170, 690, q)
+            rrect(c, 105, 650, 130, 90, 26); c.set_source_rgb(0.9, 0.1, 0.1); c.fill()
+            c.move_to(155, 670); c.line_to(195, 695); c.line_to(155, 720); c.close_path(); c.set_source_rgb(1, 1, 1); c.fill()
+            text(c, "?", 265, 720, MARKER, 80, RED)
+            c.restore()
+            note(c, "Gusto mo bang ang doktor mo, nag-aral lang sa YouTube?", 540, 1160, appear(S.t, S.at(2, 0.6)), INK, 46, 900)
         return
     # both: "Hindi!"
     DIPO(c, S, "laugh", "shrug", x=330, y=1150)
