@@ -230,10 +230,11 @@ def scene_r2(c, S):
     ke, kp = "happy", "cheer"
     if S.t >= S.L(1): ke, kp = "smile", "idle"
     if S.t >= S.L(2): ke, kp = "shock", "shrug"
-    if S.t >= S.E(2) + 0.2: ke, kp = "happy", "idle"
+    if S.t >= S.L(3): ke, kp = "happy", "point"
     KART(c, S, ke, kp)
     de, dp = "smile", "idle"
     if S.t >= S.L(1): de, dp = "happy", "clap" if S.t < S.at(1, 0.25) else "hold"
+    if S.t >= S.L(3): de, dp = "happy", "point"
     DIPO(c, S, de, dp)
     if S.t >= S.at(1, 0.25):
         q = appear(S.t, S.at(1, 0.25))
@@ -248,6 +249,17 @@ def scene_r2(c, S):
         c.restore()
     if S.on(2):
         text(c, "?!", KX + 110, 880, MARKER, 110, YELLOW, outline=INK, outline_w=10, scale=appear(S.t, S.L(2)))
+    if S.t >= S.L(3):  # Kart offers a skill trade
+        q = appear(S.t, S.at(3, 0.05))
+        c.save(); pop_at(c, 540, 930, q)
+        rrect(c, 400, 880, 280, 100, 50); c.set_source_rgb(*YELLOW); c.fill_preserve()
+        c.set_source_rgb(*INK); c.set_line_width(5); c.stroke()
+        text(c, "DEAL!", 540, 952, MARKER, 66, INK)
+        c.restore()
+        if S.t >= S.at(3, 0.35):
+            pill(c, "turo: BUWIS", DX, 1300 - 60, PURPLE, 28, alpha=fade(S.t, S.at(3, 0.35)))
+        if S.t >= S.at(3, 0.65):
+            pill(c, "turo: MAGBENTA", KX, 1300 - 60, DGREEN, 28, alpha=fade(S.t, S.at(3, 0.65)))
 
 
 def efan(c, x, y, ang, spinning):

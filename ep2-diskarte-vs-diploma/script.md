@@ -46,7 +46,9 @@
 
 **KART:** [surprised] Ha? May buwis pala 'yun?
 
-> Dipo helps with a simple notebook ledger: PUHUNAN · KITA · BUWIS ✓
+**KART:** [excited] Deal! Turuan mo 'ko sa buwis, tuturuan kita magbenta!
+
+> Dipo helps with a simple notebook ledger: PUHUNAN · KITA · BUWIS ✓. Then a "DEAL!" handshake: they trade skills.
 
 ---
 
