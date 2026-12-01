@@ -1,0 +1,32 @@
+[
+ {
+  "id": 0,
+  "sec": "ROUND 4: Pageant night",
+  "spk": "NARRATOR",
+  "text": "[dramatically] Round four. Pageant night. Runner-up lang ang kandidata natin."
+ },
+ {
+  "id": 1,
+  "sec": "ROUND 4: Pageant night",
+  "spk": "NASH",
+  "text": "[furious] Robbed! Luto 'yan! Tara, i-spam natin ng comments ang nanalo!"
+ },
+ {
+  "id": 2,
+  "sec": "ROUND 4: Pageant night",
+  "spk": "PAT",
+  "text": "[proudly] Ang galing pa rin ng representative natin! [warmly] At congrats din sa nanalo. Ang ganda ng sagot niya, in fairness."
+ },
+ {
+  "id": 3,
+  "sec": "ROUND 4: Pageant night",
+  "spk": "NARRATOR",
+  "text": "[calmly] Ang tunay na proud, hindi kailangang mang-bash para maramdaman na panalo."
+ },
+ {
+  "id": 4,
+  "sec": "ENDING",
+  "spk": "NARRATOR",
+  "text": "[cheerful] Ikaw, Pat ka ba o Nash? I-comment mo sa baba."
+ }
+]
