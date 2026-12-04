@@ -429,6 +429,31 @@ def figure(c, x, y, s=1.0, body=BLUE, kind="pat", expr="smile", pose="idle", tal
         c.set_source_rgb(0.85, 0.45, 0.35); c.set_line_width(3)
         c.move_to(-facing * 36, neck + 80); c.line_to(-facing * 14, neck + 80); c.stroke()
         c.restore()
+    elif kind == "kapit":
+        # PH-flag face paint on the cheek + backwards cap
+        c.save()
+        cx, cy = -facing * 26, head_c + 14
+        c.rectangle(cx - 12, cy - 8, 24, 8); c.set_source_rgb(*BLUE); c.fill()
+        c.rectangle(cx - 12, cy, 24, 8); c.set_source_rgb(*RED); c.fill()
+        c.move_to(cx - 12, cy - 8); c.line_to(cx - 2, cy); c.line_to(cx - 12, cy + 8); c.close_path(); c.set_source_rgb(1, 1, 1); c.fill()
+        c.arc(0, head_c - 4, R + 3, math.pi * 1.02, math.pi * 1.98); c.close_path()
+        c.set_source_rgb(1.0, 0.55, 0.1); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(5); c.stroke()
+        c.move_to(-facing * 8, head_c - 8); c.line_to(-facing * (R + 34), head_c - 8)
+        c.set_line_width(10); c.stroke()
+        c.restore()
+    elif kind == "star":
+        # celebrity: big sunglasses + gold star
+        c.save()
+        rrect(c, -44 + facing * 6, head_c - 22, 40, 26, 9); c.set_source_rgb(*INK); c.fill()
+        rrect(c, 6 + facing * 6, head_c - 22, 40, 26, 9); c.fill()
+        c.translate(facing * 40, head_c - R - 28); c.rotate(0.2)
+        c.move_to(0, -24)
+        for k in range(1, 10):
+            r = 24 if k % 2 == 0 else 10
+            a = -math.pi / 2 + k * math.pi / 5
+            c.line_to(math.cos(a) * r, math.sin(a) * r)
+        c.close_path(); c.set_source_rgb(*YELLOW); c.fill_preserve(); c.set_source_rgb(*INK); c.set_line_width(3); c.stroke()
+        c.restore()
     elif kind == "lola":
         c.save()
         c.arc(0, head_c - R + 4, R * 0.98, math.pi * 1.05, math.pi * 1.95); c.set_source_rgb(0.75, 0.75, 0.75); c.set_line_width(14); c.stroke()

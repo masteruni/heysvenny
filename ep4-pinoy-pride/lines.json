@@ -3,7 +3,7 @@
   "id": 0,
   "sec": "HOOK",
   "spk": "NARRATOR",
-  "text": "Isang beses lang kumain ng adobo... Pinoy Pride na agad? Hulaan mo kung sino ang tama."
+  "text": "[mischievously] Isang beses lang kumain ng adobo... Pinoy Pride na agad? Hulaan mo kung sino ang tama."
  },
  {
   "id": 1,
@@ -15,103 +15,103 @@
   "id": 2,
   "sec": "HOOK",
   "spk": "BIDA",
-  "text": "Uy! Proud Pinoy ako, kahit sa maliliit na bagay."
+  "text": "[happy] Uy! Proud Pinoy ako, kahit sa maliliit na bagay."
  },
  {
   "id": 3,
   "sec": "HOOK",
   "spk": "KAPIT",
-  "text": "Oh my gosh, basta may Pinoy blood, Pinoy Pride agad! Like, atin 'yan!"
+  "text": "[excited] Oh my gosh, basta may Pinoy blood, Pinoy Pride agad! Like, atin 'yan!"
  },
  {
   "id": 4,
   "sec": "ROUND 1: Ang award",
   "spk": "NARRATOR",
-  "text": "Round one. Isang Hollywood star na may lolo sa tuhod na Pinoy, nanalo ng award."
+  "text": "[dramatically] Round one. Isang Hollywood star na may lolo sa tuhod na Pinoy, nanalo ng award."
  },
  {
   "id": 5,
   "sec": "ROUND 1: Ang award",
   "spk": "KAPIT",
-  "text": "Pinoy Pride! Share niyo na, guys! Atin 'yan!"
+  "text": "[shouting] Pinoy Pride! Share niyo na, guys! Atin 'yan!"
  },
  {
   "id": 6,
   "sec": "ROUND 1: Ang award",
   "spk": "BIDA",
-  "text": "Congrats sa kanya! Pero alam mo, ang galing din ng mga OPM artists natin dito."
+  "text": "[warmly] Congrats sa kanya! Pero alam mo, ang galing din ng mga OPM artists natin dito."
  },
  {
   "id": 7,
   "sec": "ROUND 2: Ang interview",
   "spk": "NARRATOR",
-  "text": "Round two. Sa isang interview, sabi niya: I've never been to the Philippines."
+  "text": "[dramatically] Round two. Sa isang interview, sabi niya: \"I've never been to the Philippines.\""
  },
  {
   "id": 8,
   "sec": "ROUND 2: Ang interview",
   "spk": "KAPIT",
-  "text": "What?! Traydor! Unfollow na! Hindi na siya Pinoy!"
+  "text": "[furious] What?! Traydor! Unfollow na! Hindi na siya Pinoy!"
  },
  {
   "id": 9,
   "sec": "ROUND 2: Ang interview",
   "spk": "BIDA",
-  "text": "Okay lang 'yun! I-invite natin siya. Kain tayo ng sinigang!"
+  "text": "[laughs] Okay lang 'yun! I-invite natin siya. Kain tayo ng sinigang!"
  },
  {
   "id": 10,
   "sec": "ROUND 3: Ang tunay na bida",
   "spk": "NARRATOR",
-  "text": "Round three. Isang teacher sa barangay, gumawa ng libreng library mula sa donated books. Walang nag-post."
+  "text": "[dramatically] Round three. Isang teacher sa barangay, gumawa ng libreng library mula sa donated books. [short pause] Walang nag-post."
  },
  {
   "id": 11,
   "sec": "ROUND 3: Ang tunay na bida",
   "spk": "KAPIT",
-  "text": "Huh? Sino 'yan? Hindi naman viral..."
+  "text": "[confused] Huh? Sino 'yan? Hindi naman viral..."
  },
  {
   "id": 12,
   "sec": "ROUND 3: Ang tunay na bida",
   "spk": "BIDA",
-  "text": "Siya. Siya ang tunay na Pinoy Pride. Nandito lang pala."
+  "text": "[softly] Siya. Siya ang tunay na Pinoy Pride. Nandito lang pala."
  },
  {
   "id": 13,
   "sec": "LESSON",
   "spk": "NARRATOR",
-  "text": "So, ano ang pinagkaiba? Ang Pinoy Pride, hindi lang kapag sikat na sa abroad. Minsan, nasa kanto lang natin."
+  "text": "[warmly] So, ano ang pinagkaiba? Ang Pinoy Pride, hindi lang kapag sikat na sa abroad. Minsan, nasa kanto lang natin."
  },
  {
   "id": 14,
   "sec": "LESSON",
   "spk": "KAPIT",
-  "text": "Ahh... so pwede pala akong proud... kahit hindi viral."
+  "text": "[surprised] Ahh... so pwede pala akong proud... [warmly] kahit hindi viral."
  },
  {
   "id": 15,
   "sec": "ENDING",
   "spk": "NARRATOR",
-  "text": "Kasi ang tunay na Pinoy Pride, hindi lang sinasabi..."
+  "text": "[softly] Kasi ang tunay na Pinoy Pride, hindi lang sinasabi..."
  },
  {
   "id": 16,
   "sec": "ENDING",
   "spk": "BIDA",
-  "text": "Ginagawa!"
+  "text": "[shouting] Ginagawa!"
  },
  {
   "id": 17,
   "sec": "ENDING",
   "spk": "KAPIT",
-  "text": "Ginagawa!",
+  "text": "[shouting] Ginagawa!",
   "with_prev": true
  },
  {
   "id": 18,
   "sec": "ENDING",
   "spk": "NARRATOR",
-  "text": "Ikaw, sino ang Pinoy Pride sa buhay mo? Comment mo!"
+  "text": "[cheerful] Ikaw, sino ang Pinoy Pride sa buhay mo? Comment mo!"
  }
 ]
