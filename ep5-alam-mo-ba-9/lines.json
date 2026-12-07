@@ -1,0 +1,117 @@
+[
+ {
+  "id": 0,
+  "sec": "HOOK",
+  "spk": "NARRATOR",
+  "text": "[mischievously] Alam mo ba? Ang mga paborito nating Pinoy brands... may sikretong pinagmulan. Hulaan mo kung alin ang totoo.",
+  "tts": "[mischievously] Alam mo ba? Ang mga paborito nating Pinoy brands... may sikretong pinagmulan. Hulaan mo kung alin ang totoo."
+ },
+ {
+  "id": 1,
+  "sec": "HOOK",
+  "spk": "NASH",
+  "text": "[confident] Easy! Lahat 'yan, alam ko!",
+  "tts": "[confident] Easy! Lahat 'yan, alam ko!"
+ },
+ {
+  "id": 2,
+  "sec": "HOOK",
+  "spk": "PAT",
+  "text": "[happy] Sige nga, Nash. Game!",
+  "tts": "[happy] Sige nga, Nash. Game!"
+ },
+ {
+  "id": 3,
+  "sec": "FACT 1",
+  "spk": "NARRATOR",
+  "text": "[dramatically] Number one. Ang Jollibee... nagsimula bilang ice cream parlor. Totoo o hindi?",
+  "tts": "[dramatically] Number one. Ang Jollibee... nagsimula bilang ice cream parlor. Totoo o hindi?",
+  "pause_after": 2.8
+ },
+ {
+  "id": 4,
+  "sec": "FACT 1",
+  "spk": "NASH",
+  "text": "[confident] Hindi! Burger agad 'yan, pre!",
+  "tts": "[confident] Hindi! Burger agad 'yan, pre!"
+ },
+ {
+  "id": 5,
+  "sec": "FACT 1",
+  "spk": "NARRATOR",
+  "text": "[excited] Totoo! Noong 1975, Magnolia ice cream parlor ito sa Cubao. Pero mas pinilahan ng tao ang burger... kaya noong 1978, naging Jollibee.",
+  "tts": "[excited] Totoo! Noong nineteen seventy-five, Magnolia ice cream parlor ito sa Cubao. Pero mas pinilahan ng tao ang burger... kaya noong nineteen seventy-eight, naging Jollibee."
+ },
+ {
+  "id": 6,
+  "sec": "FACT 1",
+  "spk": "NASH",
+  "text": "[shocked] Ha?! Ice cream pala dati ang Jollibee?!",
+  "tts": "[shocked] Ha?! Ice cream pala dati ang Jollibee?!"
+ },
+ {
+  "id": 7,
+  "sec": "FACT 2",
+  "spk": "NARRATOR",
+  "text": "[dramatically] Number two. Ang Max's Restaurant... nagsimula para sa mga sundalong Amerikano. Totoo o hindi?",
+  "tts": "[dramatically] Number two. Ang Max's Restaurant... nagsimula para sa mga sundalong Amerikano. Totoo o hindi?",
+  "pause_after": 2.8
+ },
+ {
+  "id": 8,
+  "sec": "FACT 2",
+  "spk": "PAT",
+  "text": "[thoughtful] Hmm... parang totoo?",
+  "tts": "[thoughtful] Hmm... parang totoo?"
+ },
+ {
+  "id": 9,
+  "sec": "FACT 2",
+  "spk": "NARRATOR",
+  "text": "[warmly] Totoo! Noong 1945, pagkatapos ng World War II, nagbukas si Maximo Gimenez ng café para sa mga sundalong Amerikano. At ang sikat na fried chicken? Recipe ng pamangkin niyang si Ruby.",
+  "tts": "[warmly] Totoo! Noong nineteen forty-five, pagkatapos ng World War II, nagbukas si Maximo Gimenez ng café para sa mga sundalong Amerikano. At ang sikat na fried chicken? Recipe ng pamangkin niyang si Ruby."
+ },
+ {
+  "id": 10,
+  "sec": "FACT 3",
+  "spk": "NARRATOR",
+  "text": "[mischievously] Number three. Ang Coffee Bean and Tea Leaf... pag-aari na ng Jollibee. Totoo o hindi?",
+  "tts": "[mischievously] Number three. Ang Coffee Bean and Tea Leaf... pag-aari na ng Jollibee. Totoo o hindi?",
+  "pause_after": 2.8
+ },
+ {
+  "id": 11,
+  "sec": "FACT 3",
+  "spk": "NASH",
+  "text": "[proudly] ATIN 'YAN! Pinoy 'yan!",
+  "tts": "[proudly] ATIN 'YAN! Pinoy 'yan!"
+ },
+ {
+  "id": 12,
+  "sec": "FACT 3",
+  "spk": "NARRATOR",
+  "text": "[laughs] May twist! Galing America ang Coffee Bean, simula pa 1963. Pero noong 2019, binili ito ng Jollibee group. Kaya... medyo atin na nga!",
+  "tts": "[laughs] May twist! Galing America ang Coffee Bean, simula pa nineteen sixty-three. Pero noong twenty nineteen, binili ito ng Jollibee group. Kaya... medyo atin na nga!"
+ },
+ {
+  "id": 13,
+  "sec": "FACT 3",
+  "spk": "NASH",
+  "text": "[happy] Sabi ko sa'yo eh!",
+  "tts": "[happy] Sabi ko sa'yo eh!"
+ },
+ {
+  "id": 14,
+  "sec": "ENDING",
+  "spk": "PAT",
+  "text": "[warmly] Kita mo? Ang galing ng Pinoy. Mula sa maliit na ice cream stand, hanggang sa buong mundo.",
+  "tts": "[warmly] Kita mo? Ang galing ng Pinoy. Mula sa maliit na ice cream stand, hanggang sa buong mundo."
+ },
+ {
+  "id": 15,
+  "sec": "ENDING",
+  "spk": "NARRATOR",
+  "text": "[cheerful] Ilan ang tama mo? At may 'Alam mo ba?' ka? Comment mo, baka ikaw ang next episode!",
+  "tts": "[cheerful] Ilan ang tama mo? At may 'Alam mo ba?' ka? Comment mo, baka ikaw ang next episode!"
+ }
+]
