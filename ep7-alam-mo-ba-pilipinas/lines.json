@@ -1,0 +1,62 @@
+[
+ {
+  "id": 0,
+  "sec": "HOOK",
+  "spk": "NARRATOR",
+  "text": "[mischievously] Alam mo ba? May mali sa tinuro sa'tin tungkol sa Pilipinas."
+ },
+ {
+  "id": 1,
+  "sec": "HOOK",
+  "spk": "NASH",
+  "text": "[shocked] Ha?! Ano?"
+ },
+ {
+  "id": 2,
+  "sec": "FACT 1",
+  "spk": "NARRATOR",
+  "text": "[dramatically] Ilan ang isla ng Pilipinas? Hindi na seven thousand, one hundred seven."
+ },
+ {
+  "id": 3,
+  "sec": "FACT 1",
+  "spk": "NARRATOR",
+  "text": "[excited] Noong twenty sixteen, gamit ang radar, inanunsyo ng gobyerno: seven thousand, six hundred forty-one!"
+ },
+ {
+  "id": 4,
+  "sec": "FACT 1",
+  "spk": "NASH",
+  "text": "[shocked] May five hundred thirty-four na isla na hindi ko alam?!"
+ },
+ {
+  "id": 5,
+  "sec": "FACT 2",
+  "spk": "NARRATOR",
+  "text": "[storytelling] Ang pangalang Pilipinas? Galing kay Philip ng Espanya. Pero twist: prinsipe pa lang siya noon, fifteen forty-three."
+ },
+ {
+  "id": 6,
+  "sec": "FACT 2",
+  "spk": "PAT",
+  "text": "[laughs] Prinsipe pa lang, may bansa na agad?"
+ },
+ {
+  "id": 7,
+  "sec": "FACT 3",
+  "spk": "NARRATOR",
+  "text": "[mischievously] At bago 'yan? Noong fifteen twenty-one, tinawag tayong Islas de San Lázaro."
+ },
+ {
+  "id": 8,
+  "sec": "FACT 3",
+  "spk": "NASH",
+  "text": "[confused] San Lazaro? Parang ospital!"
+ },
+ {
+  "id": 9,
+  "sec": "ENDING",
+  "spk": "NARRATOR",
+  "text": "[cheerful] Ilan ang alam mo? Comment mo! Follow para sa next 'Alam mo ba?'"
+ }
+]
