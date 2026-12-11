@@ -1,0 +1,117 @@
+[
+ {
+  "id": 0,
+  "sec": "HOOK",
+  "spk": "NARRATOR",
+  "text": "[mischievously] Setyembre pa lang... Pasko na? Dalawang Pinoy, parehong mahilig sa Pasko. Pero isa lang ang may tunay na Paskong Pinoy. Hulaan mo kung sino."
+ },
+ {
+  "id": 1,
+  "sec": "HOOK",
+  "spk": "NARRATOR",
+  "text": "Meet Pat... at si Nash."
+ },
+ {
+  "id": 2,
+  "sec": "HOOK",
+  "spk": "PAT",
+  "text": "[happy] Merry Christmas! Ang Pasko para sa'kin, pamilya at kapitbahay."
+ },
+ {
+  "id": 3,
+  "sec": "HOOK",
+  "spk": "NASH",
+  "text": "[confident] Yo! Pinakamahabang Pasko sa mundo, TAYO! Talo kayong lahat!"
+ },
+ {
+  "id": 4,
+  "sec": "ROUND 1: Ber months",
+  "spk": "NARRATOR",
+  "text": "[dramatically] Round one. September one."
+ },
+ {
+  "id": 5,
+  "sec": "ROUND 1: Ber months",
+  "spk": "NASH",
+  "text": "[excited] Todo na ang Christmas songs! Speaker sa labas, full volume! Post ko na: Ber months na!"
+ },
+ {
+  "id": 6,
+  "sec": "ROUND 1: Ber months",
+  "spk": "PAT",
+  "text": "[warmly] Ako? Gumawa kami ng parol kasama ang mga bata sa kapitbahay. Libre, pero masaya!"
+ },
+ {
+  "id": 7,
+  "sec": "ROUND 2: Noche Buena",
+  "spk": "NARRATOR",
+  "text": "[dramatically] Round two. Noche Buena."
+ },
+ {
+  "id": 8,
+  "sec": "ROUND 2: Noche Buena",
+  "spk": "NASH",
+  "text": "[proudly] Labindalawang putahe! For the gram! [short pause] [nervously] ...pero utang lahat sa credit card."
+ },
+ {
+  "id": 9,
+  "sec": "ROUND 2: Noche Buena",
+  "spk": "PAT",
+  "text": "[happy] Spaghetti, hamon, at puto lang. Pero may extra plate kami para kay kuya guard."
+ },
+ {
+  "id": 10,
+  "sec": "ROUND 3: Ang mga inaanak",
+  "spk": "NARRATOR",
+  "text": "[dramatically] Round three. Dumating ang mga inaanak."
+ },
+ {
+  "id": 11,
+  "sec": "ROUND 3: Ang mga inaanak",
+  "spk": "NASH",
+  "text": "[panicked] Sabihin niyo wala ako! WALA AKO!"
+ },
+ {
+  "id": 12,
+  "sec": "ROUND 3: Ang mga inaanak",
+  "spk": "PAT",
+  "text": "[laughs] Ito, maliit lang. Pero tara, samahan kita mag-Jollibee!"
+ },
+ {
+  "id": 13,
+  "sec": "LESSON",
+  "spk": "NARRATOR",
+  "text": "[warmly] So, ano ang pinagkaiba? Ang Pasko ni Nash, pa-sikat. Ang Pasko ni Pat, pagbibigay. Hindi kailangan ng mamahaling regalo... kailangan lang ng puso."
+ },
+ {
+  "id": 14,
+  "sec": "LESSON",
+  "spk": "NASH",
+  "text": "[surprised] Ahh... so ang Pasko, hindi pala pa-sikat... [warmly] pagbibigay pala."
+ },
+ {
+  "id": 15,
+  "sec": "ENDING",
+  "spk": "NARRATOR",
+  "text": "[softly] Kasi ang tunay na Paskong Pinoy, hindi lang sinasabi..."
+ },
+ {
+  "id": 16,
+  "sec": "ENDING",
+  "spk": "PAT",
+  "text": "[shouting] Ginagawa!"
+ },
+ {
+  "id": 17,
+  "sec": "ENDING",
+  "spk": "NASH",
+  "text": "[shouting] Ginagawa!",
+  "with_prev": true
+ },
+ {
+  "id": 18,
+  "sec": "ENDING",
+  "spk": "NARRATOR",
+  "text": "[cheerful] Ano ang pinaka-Pinoy na Christmas tradition sa pamilya niyo? Comment mo! Merry Christmas, mga ka-Pinoy!"
+ }
+]
